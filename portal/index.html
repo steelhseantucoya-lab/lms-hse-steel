@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="Portal Integral de Gestión HSE STEEL Ingeniería">
+  <title>STEEL Ingeniería | Portal Integral HSE</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#inicio" aria-label="STEEL Ingeniería, inicio">
+        <span class="brand-mark">S</span>
+        <span class="brand-copy"><strong>STEEL</strong><small>INGENIERÍA · HSE</small></span>
+      </a>
+      <div class="side-label">PLATAFORMA HSE</div>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <button class="nav-link active" data-view="inicio"><span>▦</span> Panel principal</button>
+        <button class="nav-link" data-view="documental"><span>▤</span> Módulo 1 · Documental</button>
+        <button class="nav-link" data-view="miper"><span>⬡</span> Módulo 2 · MIPER</button>
+        <button class="nav-link" data-view="autorreporte"><span>✳</span> Módulo 3 · Autorreporte IA</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="status-dot"></div>
+        <div><strong>Portal HSE</strong><small>Versión inicial de desarrollo</small></div>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menú">☰</button>
+        <div><span class="crumb">STEEL INGENIERÍA</span><strong id="pageTitle">Panel principal</strong></div>
+        <div class="topbar-right"><span class="demo-pill">ENTORNO DEMO</span><span class="avatar">HSE</span></div>
+      </header>
+      <div id="content" class="content" aria-live="polite"></div>
+      <footer class="footer"><strong>STEEL</strong> INGENIERÍA · SEGURIDAD, PREVENCIÓN Y MEJORA CONTINUA <span>Portal Integral HSE · Construcción inicial</span></footer>
+    </main>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
